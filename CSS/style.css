@@ -1,0 +1,17 @@
+table{
+    width: 100%;
+    border: 1px solid;
+    border-spacing: 15px;
+    padding: 5px;
+    text-align: center;
+}
+
+.aprobado {
+    color: #1b5e20;
+    font-weight: bold;
+}
+
+.reprobado {
+    color: #b71c1c;
+    font-weight: bold;
+}
